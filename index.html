@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Eve at The Rectory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:#a3132b;--green:#1b5a3b;--pine:light-dark(#123d2b,#0b2419);--gold:#e9c46a;--card:light-dark(#fff,#16241d);--ink:light-dark(#18201b,#eef3ef);--mute:light-dark(#56625a,#a8b8ad);--line:light-dark(#cdd6cf,#36493e);--err:light-dark(#b3261e,#ff8a80);--alt:light-dark(#1b5a3b,#8fd4ac)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--pine);color:var(--ink);font:17px/1.55 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:560px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{color:#fff;padding:60px 20px 112px;background:radial-gradient(rgb(255 255 255/.3) 1.5px,transparent 2.5px) 0 0/36px 36px,radial-gradient(rgb(255 255 255/.18) 1px,transparent 2px) 18px 11px/25px 25px,linear-gradient(var(--red),#8a0f24)}
+h1{font:400 clamp(38px,9vw,56px)/1.02 "DM Serif Display",Georgia,serif;margin:0 0 16px}
+.meta{font-weight:600;margin:0;color:#ffe9b8}
+</style>
+<!-- ===== EVENT DETAILS ===== -->
+<header>
+  <div class="wrap">
+    <h1>Christmas Eve at The Rectory</h1>
+    <p class="meta">Thursday, December 24 · 8:30 pm</p>
+  </div>
+</header>
+
+<style>
+main{padding:0 16px 64px}
+.card{position:relative;background:var(--card);border-radius:18px;padding:30px 24px 30px;margin-top:-76px;box-shadow:0 16px 40px rgb(0 0 0/.3);border-top:6px solid var(--green)}
+.holly{position:absolute;top:-44px;right:10px;width:116px;height:auto}
+.lead{font-weight:700;font-size:19px;margin:0 0 8px;padding-right:72px}
+.blurb{margin:0 0 26px;color:var(--mute)}
+.field{margin-bottom:20px}
+label{display:block;font-weight:600;margin-bottom:6px}
+.hint{font-weight:400;color:var(--mute);font-size:15px}
+input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;min-height:50px}
+input:focus{outline:3px solid color-mix(in srgb,var(--green) 35%,transparent);outline-offset:1px;border-color:var(--alt)}
+input[aria-invalid=true]{border-color:var(--err)}
+button{font:inherit;font-weight:700;font-size:17px;color:#fff;background:var(--red);border:0;border-radius:10px;padding:14px 22px;min-height:50px;width:100%;cursor:pointer}
+button:hover{filter:brightness(1.12)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+button:disabled{opacity:.6;cursor:default}
+.msg{color:var(--err);font-size:15px;min-height:1.5em;margin:10px 0 0}
+#done{text-align:center;padding:14px 0 4px}
+#done h2{font:400 34px/1.1 "DM Serif Display",Georgia,serif;color:var(--red);margin:0 0 8px}
+@media (prefers-color-scheme:dark){#done h2{color:#ff8f9f}}
+#done p{margin:0 0 22px;color:var(--mute)}
+.ghost{background:transparent;color:var(--alt);border:1.5px solid var(--alt)}
+</style>
+<main>
+  <div class="wrap card">
+    <svg class="holly" viewBox="0 0 92 62" aria-hidden="true">
+      <defs>
+        <path id="leaf" d="M0 0Q4-7 9-7L10-12 15-8 19-13 22-8 27-11 28-5 38 0 28 5 27 11 22 8 19 13 15 8 10 12 9 7Q4 7 0 0Z"/>
+      </defs>
+      <g transform="translate(46 40)">
+        <use href="#leaf" transform="rotate(-150)" fill="#1b5a3b"/>
+        <use href="#leaf" transform="rotate(-30)" fill="#237249"/>
+        <path d="M0 0L-33 -19M0 0L33 -19" stroke="#0f3a25" stroke-width="1.3" opacity=".7"/>
+        <circle cx="-6" cy="-2" r="6.5" fill="#c8102e"/>
+        <circle cx="6" cy="-2" r="6.5" fill="#b00d27"/>
+        <circle cx="0" cy="7" r="6.5" fill="#d4142f"/>
+        <circle cx="-8" cy="-4.5" r="1.8" fill="#fff" opacity=".6"/>
+        <circle cx="4" cy="-4.5" r="1.8" fill="#fff" opacity=".6"/>
+        <circle cx="-2" cy="4.5" r="1.8" fill="#fff" opacity=".6"/>
+      </g>
+    </svg>
+
+    <!-- ===== DESCRIPTION ===== -->
+    <p class="lead">Cocktails, dessert and carols at the piano.</p>
+    <p class="blurb">A little before 10, the party heads over to the church for the 10 pm service. Come along, or head home to wait for Santa.</p>
+
+    <form id="f" novalidate>
+      <div class="field">
+        <label for="nm">Name</label>
+        <input id="nm" name="nm" type="text" autocomplete="name" maxlength="100" required>
+      </div>
+      <div class="field">
+        <label for="ct">Number of attendees <span class="hint">(including you)</span></label>
+        <input id="ct" name="ct" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="2" required>
+      </div>
+      <button type="submit">Count me in</button>
+      <p class="msg" id="msg" role="alert"></p>
+    </form>
+
+    <div id="done" hidden>
+      <h2 id="thx"></h2>
+      <p id="sub"></p>
+      <button type="button" class="ghost" id="again">Sign up someone else</button>
+    </div>
+  </div>
+</main>
+
+<script>
+{
+  // Your Apps Script web app URL (stays the same when you deploy a new version)
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzhTKyTGZ2LIi_G52VFsJ04zD2oixFDscDpGg1dIk1yclywwG5dihio_8LpMU5MF5lK/exec';
+
+  const f = document.getElementById('f');
+  const nm = document.getElementById('nm');
+  const ct = document.getElementById('ct');
+  const msg = document.getElementById('msg');
+  const btn = f.querySelector('button');
+  const done = document.getElementById('done');
+  const LABEL = 'Count me in';
+
+  const showDone = (name, n) => {
+    document.getElementById('thx').textContent = 'Merry Christmas, ' + name.split(' ')[0] + '!';
+    document.getElementById('sub').textContent = "You're down for " + n + (n === 1 ? ' person' : ' people') + '. See you on the 24th.';
+    f.hidden = true;
+    done.hidden = false;
+  };
+
+  const fail = (text, el) => {
+    msg.textContent = text;
+    if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); }
+  };
+
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    msg.textContent = '';
+    nm.removeAttribute('aria-invalid');
+    ct.removeAttribute('aria-invalid');
+
+    const name = nm.value.trim();
+    const raw = ct.value.trim();
+    const n = parseInt(raw, 10);
+    if (!name) return fail('Please enter your name.', nm);
+    if (!/^\d+$/.test(raw) || n < 1 || n > 99) return fail('Please enter a number of attendees from 1 to 99.', ct);
+
+    btn.disabled = true;
+    btn.textContent = 'Saving…';
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 20000);
+    fetch(ENDPOINT, {
+      method: 'POST',
+      body: new URLSearchParams({ name: name, count: String(n) }),
+      credentials: 'omit',
+      signal: ctrl.signal
+    })
+      .then(r => r.json())
+      .then(d => {
+        clearTimeout(timer);
+        if (!d || !d.ok) throw new Error('not saved');
+        showDone(name, n);
+      })
+      .catch(() => {
+        clearTimeout(timer);
+        btn.disabled = false;
+        btn.textContent = LABEL;
+        fail("Sorry, that didn't go through. Please try again.");
+      });
+  });
+
+  document.getElementById('again').addEventListener('click', () => {
+    f.reset();
+    btn.disabled = false;
+    btn.textContent = LABEL;
+    done.hidden = true;
+    f.hidden = false;
+    nm.focus();
+  });
+}
+</script>
+</body>
+</html>
